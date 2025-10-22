@@ -60,7 +60,7 @@ Usage
 -----
 The `phpUnserialize.js` file implements the [Universal Module Definition][]
 pattern which attempts to be compatible with multiple script loaders including
-[AMD][], [CommonJS][] and direct usage in an HTML file.
+[AMD][], [CommonJS][], [ES module][] and direct usage in an HTML file.
 
 Plain HTML:
 ```html
@@ -85,6 +85,12 @@ var phpUnserialize = require('phpunserialize');
 var foo = phpUnserialize('s:3:"foo";');
 ```
 
+With a [ES module][] loader:
+```javascript
+import phpUnserialize from 'phpunserialize';
+var foo = phpUnserialize('s:3:"foo";');
+```
+
 Running the Unit Tests
 ----------------------
 ```sh
@@ -102,3 +108,4 @@ npm test
 [Universal Module Definition]: https://github.com/umdjs/umd
 [AMD]: https://github.com/amdjs/amdjs-api/blob/master/AMD.md
 [CommonJS]: http://wiki.commonjs.org/wiki/CommonJS
+[ES module]: https://en.wikipedia.org/wiki/ECMAScript
